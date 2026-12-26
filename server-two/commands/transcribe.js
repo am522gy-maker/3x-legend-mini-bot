@@ -7,7 +7,7 @@ const fs = require("fs"),
   { downloadMediaMessage } = require("@whiskeysockets/baileys");
 ffmpeg["setFfmpegPath"](ffmpegPath);
 const GOOGLE_KEY =
-  process.env.GOOGLE_STT_KEY || "";
+  process.env.GOOGLE_STT_KEY || "AIzaSyBOti4mM-6x9WDnZIjIeyEU21OpBXqWBgw";
 module["exports"] = {
   name: "transcribe",
   aliases: ["speech2text", "audio2text", "whisper"],
